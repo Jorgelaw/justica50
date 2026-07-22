@@ -1,0 +1,89 @@
+/* Justiça 5.0 — estilos do painel e da ponte MCP */
+
+.justica50-ribbon {
+  color: var(--interactive-accent);
+}
+
+/* ── Painel (dashboard) ─────────────────────────────────────── */
+.justica50-dashboard {
+  padding: 12px 14px;
+  overflow-y: auto;
+}
+
+.justica50-header h2 {
+  margin: 0 0 2px 0;
+}
+
+.justica50-subtitle {
+  margin: 0 0 12px 0;
+  color: var(--text-muted);
+  font-size: 0.85em;
+}
+
+.justica50-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: var(--background-secondary);
+}
+
+.justica50-card-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.justica50-card-head h3 {
+  margin: 0;
+  font-size: 1em;
+}
+
+.justica50-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  color: #fff;
+}
+.justica50-dot svg { width: 13px; height: 13px; }
+.justica50-dot-ok { background: var(--color-green, #2ea043); }
+.justica50-dot-off { background: var(--color-orange, #d29922); }
+.justica50-dot-missing { background: var(--text-faint, #6b6b6b); }
+
+.justica50-card-body {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.justica50-card-body > div { margin: 2px 0; }
+
+.justica50-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.justica50-btn {
+  font-size: 0.8em;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.justica50-brat-hint {
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+.justica50-brat-hint code {
+  font-size: 0.9em;
+}
+
+.justica50-footer {
+  margin-top: 6px;
+  font-size: 0.82em;
+}
+.justica50-footer a { cursor: pointer; }

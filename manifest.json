@@ -1,0 +1,10 @@
+{
+  "id": "justica50",
+  "name": "Justiça 5.0",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Suíte jurídica para o Obsidian: ponte MCP (PJe/DataJud) unificada com integração ao Templater e ao Smart Connections, com painel, comandos e configuração num só lugar.",
+  "author": "Jorge Law / ToadaLab",
+  "authorUrl": "https://github.com/Jorgelaw",
+  "isDesktopOnly": true
+}
